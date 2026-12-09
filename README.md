@@ -2,7 +2,9 @@
 
 V1.0.1 by mutanwulf
 
-Link: [Piwigo extension manager](https://piwigo.org/ext/index.php?eid=1141)Sichert Datenbank und Alben direkt aus der Administration - ohne Konsole, in kleinen Dateien, auch direkt zum Herunterladen. Geeignet für Shared Hosting ebenso.  
+Link: [Piwigo extension manager](https://piwigo.org/ext/index.php?eid=1141)
+
+Sichert Datenbank und Alben direkt aus der Administration - ohne Konsole, in kleinen Dateien, auch direkt zum Herunterladen. Geeignet für Shared Hosting ebenso.  
 Einfache Wiederherstellung anhand der zip-dateien auf den gleichen Server.
 
 Für igrgendwelche Datenverluste kann nicht gehaftet werden, daher überprüft euer backup!
