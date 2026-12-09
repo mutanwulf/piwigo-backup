@@ -1,0 +1,1 @@
+Backs up the database and albums right from the administration - no console needed, in small steps, optionally as direct download. Suited for shared hosting.

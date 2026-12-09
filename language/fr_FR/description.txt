@@ -1,0 +1,1 @@
+Sauvegarde la base de données et les albums depuis l'administration - sans console, par petites étapes, y compris en téléchargement direct. Adapté à l'hébergement mutualisé.
