@@ -2,7 +2,7 @@
 /*
 Plugin Name: Piwigo Backup
 Version: 1.0.1
-Description: Backs up the database and albums from the administration - no console needed, in small steps, optionally as direct download. Suited for shared hosting.
+Description: Backs up the database and albums from the administration - no console needed, in small tiles, optionally as direct download. Suited for shared hosting.
 Plugin URI: https://piwigo.org
 Author: ms@comsertec
 Has Settings: true
